@@ -7,6 +7,11 @@ Schmits Android Audio File Player, shown as **Schmits Audio** under the app icon
 
 The player supports **MP3, FLAC, WAV, M4A, AAC, Opus, OGG, and OGA**. Playback depends on the codec used in each file and the device’s decoding support.
 
+## Screenshots
+
+<img src="playlist-view.jpg" alt="Main playlist with Track Replay Gain selected" width="300">
+<img src="cover-art-view.jpg" alt="Cover Art view during playback" width="300">
+
 ## Getting started
 
 - **Grant access to Music.** When Android opens the folder picker, select the **Music** folder in internal storage and tap **Use this folder**. The app uses that folder and its subfolders to browse music and work with playlists.
