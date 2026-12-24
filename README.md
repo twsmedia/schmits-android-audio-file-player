@@ -1,11 +1,11 @@
 # Schmits Android Audio File Player
 
-**Version 0.13.8 · Android 13 or later**  
+**Version 0.13.10 · Android 13 or later**  
 **Created by Timothy W Schmits with Codex**
 
 Schmits Android Audio File Player, shown as **Schmits Audio** under the app icon, is a local music player inspired by classic Winamp. It is designed for listeners who organize music in folders, build playlists by hand, or browse a collection by artist and album. It includes gapless playback, direct Replay Gain controls, limited playlist repeats, and tools for saving long playlists in smaller groups.
 
-The player supports **MP3, FLAC, WAV, M4A, AAC, Opus, OGG, and OGA**. Playback depends on the codec used in each file and the device’s decoding support.
+The player supports **MP3, FLAC, WAV, M4A, AAC, Opus, OGG, OGA, and standard MIDI (.mid and .midi)**. Playback depends on the codec used in each file and the device’s decoding support. Add MIDI files with **+Files** or **+Folders** and play them alongside your other tracks.
 
 ## Screenshots
 
@@ -56,7 +56,7 @@ Each row shows its playlist position, song title, and duration. A marker identif
 - **Remove all tracks above/below** removes the rows on the chosen side of an entered row number. The entered row is kept.
 - **Remove all tracks** clears the main playlist after confirmation. These editing commands affect playlist entries. The audio files stay on your device.
 
-Tap **Sort** to choose **AlphaSort1** (word-based library sorting), **AlphaSort2** (character-based sorting with distinct apostrophe handling), **Filename**, **Length**, **Reverse**, or **Randomize**. The alphabetic options account for leading articles such as **A**, **An**, and **The**. **Randomize** reorganizes the displayed playlist, while **Shuffle** controls the playback order.
+Tap **Sort** to choose **AlphaSort1** (word-based library sorting), **AlphaSort2** (character-based sorting that sorts an apostrophe after a space and before the letter **a**), **Filename**, **Length**, **Reverse**, or **Randomize**. The alphabetic options account for leading articles such as **A**, **An**, and **The**. **Randomize** reorganizes the displayed playlist, while **Shuffle** controls the playback order.
 
 ## Loading, saving, and deleting playlist files
 
@@ -88,6 +88,17 @@ Long-press **Save** to switch to **Del**, then tap **Del** to choose a folder. T
 - **Cover Art** shows embedded images for the current track. When more than one image is available, swipe left or right to browse them.
 - **Tags** shows the current track’s available metadata in a scrollable view. Tap the outlined **Cover Art** or **Tags** button again to return to the main playlist.
 
+## Lyrics and karaoke-style playback
+
+1. Press and hold **Tags** until the button changes to **Lyrics**.
+2. Play a song, then tap **Lyrics** to show its lyrics in the playlist area. With timed lyrics, the app highlights the current line and scrolls in time with the song. If you seek to another point, the highlight follows the new playback position.
+3. Tap **Lyrics** again to return to the playlist. Press and hold **Lyrics** to switch the button back to **Tags**.
+
+- **Separate lyrics file.** Put the `.lrc` file in the same folder as the song and give both files the same base name. For example, `My Song.mp3` matches `My Song.lrc`.
+- **Embedded lyrics.** The app can read supported lyric tags stored inside the audio file, including MP3 ID3 lyrics. Timed lyrics can follow playback karaoke-style. Plain lyrics appear as scrollable text.
+
+Karaoke-style display follows the words while the original audio plays, including any vocals in the recording.
+
 ## Appearance and playlist scrolling
 
 Open the **three-dot menu** in the upper-right corner for light and dark modes, **Text color…**, and **Random color**. When Random color is enabled, the app chooses a new readable text color when you press **Play** to start or resume playback, or when you tap a track to start playback while nothing is playing.
@@ -105,7 +116,7 @@ The same menu offers **Stop playback**, **Clear playlist**, and **About Schmits 
 ## Installation and contact
 
 - **Android requirement.** Android 13 or later.
-- **Updating from 0.13.7.** Install the 0.13.8 APK over the existing installation.
+- **Updating from 0.13.9.** Install the 0.13.10 APK over the existing installation.
 - **Developer.** Timothy W Schmits
 - **Contact.** `timothy.w.schmits@protonmail.com`
 
